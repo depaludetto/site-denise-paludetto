@@ -25,7 +25,7 @@ function enviarFormulario() {
     'Olá, Denise! Meu nome é ' + nome + '.\n\n' +
     (mensagem || 'Gostaria de agendar uma conversa inicial.')
   );
-  window.open('https://wa.me/5500000000000?text=' + texto, '_blank');
+  window.open('https://wa.me/5511999012060?text=' + texto, '_blank');
 }
 
 // Destaque de link ativo no scroll
